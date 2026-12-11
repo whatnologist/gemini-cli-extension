@@ -1,7 +1,7 @@
 {
   "name": "get-shouting",
-  "version": "1.2.2",
-  "description": "Plan cross-channel campaigns and run social posts, email, SMS, CRM journeys, inbox replies, and paid ads on Meta, Google, and TikTok, plus marketing analytics. One MCP URL (50 tools) at www.getshouting.app/api/mcp.",
+  "version": "1.2.3",
+  "description": "Get Shouting let's you create and publish multi-channel marketing campaigns: social posts, paid ads, email, SMS, CRM and analytics. From fully agentic to fully manual, you always have control.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "get-shouting": {
